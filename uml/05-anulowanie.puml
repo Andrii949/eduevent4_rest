@@ -1,0 +1,30 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+title Anulowanie zapisu i awans
+start
+:Zweryfikuj aktora i Idempotency-Key;
+:BEGIN;
+:Zablokuj pulę, potem zapis;
+if (Zapis już CANCELLED?) then (tak)
+ :Zwróć aktualny stan bez nowych skutków;
+else (nie)
+ :Sprawdź uprawnienia i termin;
+ :Zmień zapis na CANCELLED;
+ if (Poprzedni status CONFIRMED?) then (tak)
+  :confirmed_count -= 1;
+  if (Istnieje WAITLISTED?) then (tak)
+   :Pierwszy po id dostaje CONFIRMED;
+   :Aktualizuj oba liczniki;
+   :Dodaj historię i PromotedFromWaitlist;
+  endif
+ else (nie)
+  :waitlisted_count -= 1;
+ endif
+ :Dodaj historię i EnrollmentCancelled;
+endif
+:Utrwal wynik idempotencji;
+:COMMIT;
+:Odpowiedź 200;
+stop
+@enduml

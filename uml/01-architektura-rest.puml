@@ -1,0 +1,31 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+title EduEvent 4: architektura REST
+actor Uczestnik
+actor Organizator
+rectangle "Moduł 1\nJWT / tożsamość" as M1
+rectangle "Moduł 2\nwydarzenia" as M2
+rectangle "Moduł 4" {
+  component "FastAPI\nroutery i przypadki użycia" as API
+  database "PostgreSQL\npule, zapisy, historia\nidempotencja, outbox" as PG
+  component "Worker\nOutboxRelay + HTTPX" as W
+  component "Redis opcjonalnie\ncache, rate limit" as R
+}
+rectangle "Moduł 7\nREST + trwały inbox\npowiadomienia" as M7
+rectangle "Moduły 6 i 8\nobecność i raporty" as M68
+Uczestnik --> API : REST / JWT
+Organizator --> API : REST / JWT
+M1 ..> API : kontrakt tokena
+M2 --> API : PUT /internal/v1/events/{id}/seat-pool
+API --> PG : transakcja
+API ..> R : krótki timeout, po COMMIT
+W --> PG : odczyt outboxu i zapis ACK
+W --> M7 : POST /internal/v1/enrollment-events
+M7 --> W : 200/201/204 po trwałym przyjęciu
+M68 --> API : uprawniony GET
+note bottom of PG
+  PostgreSQL rozstrzyga przydział miejsc.
+  HTTP do M7 działa poza transakcją zapisu.
+end note
+@enduml

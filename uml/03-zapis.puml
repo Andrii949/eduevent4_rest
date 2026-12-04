@@ -1,0 +1,27 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+title Rejestracja uczestnika
+actor Uczestnik as U
+participant API
+database PostgreSQL as DB
+U -> API : POST /events/{id}/enrollments\nJWT + Idempotency-Key
+API -> API : walidacja i autoryzacja
+API -> DB : BEGIN / rezerwacja klucza
+alt zakończony identyczny klucz
+ DB --> API : utrwalona odpowiedź
+ API --> U : pierwotny status i body
+else nowe żądanie
+ API -> DB : SELECT pula FOR UPDATE
+ API -> API : czas, okno, duplikat, limit
+ API -> DB : zapis + liczniki + historia
+ API -> DB : outbox + wynik idempotencji
+ API -> DB : COMMIT
+ DB --> API : sukces
+ API --> U : 201 / CONFIRMED lub WAITLISTED
+end
+note over API,DB
+  Brak HTTP do innych modułów w tej transakcji.
+  Awaria cache po COMMIT nie zmienia sukcesu.
+end note
+@enduml

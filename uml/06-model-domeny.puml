@@ -1,0 +1,124 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+hide empty members
+title Moduł 4: model domeny
+
+
+enum PoolStatus {
+  OPEN
+  CLOSED
+  CANCELLED
+}
+
+enum EnrollmentStatus {
+  CONFIRMED
+  WAITLISTED
+  CANCELLED
+}
+
+enum EnrollmentSource {
+  PARTICIPANT
+  ORGANIZER
+}
+
+class SeatPool <<aggregate root>> {
+  +event_id: int
+  +organizer_id: int
+  +title: str
+  +starts_at: datetime
+  +status: PoolStatus
+  +capacity: int
+  +waitlist_limit: int [0..1]
+  +confirmed_count: int
+  +waitlisted_count: int
+  +registration_opens_at: datetime
+  +registration_closes_at: datetime [0..1]
+  +cancellation_closes_at: datetime [0..1]
+  +source_version: int
+  +event_sequence: int
+  --
+  +is_registration_open(now): bool
+  +enroll(user_id, source, now): Enrollment
+  +cancel(enrollment, actor_id, reason, now): list<DomainEvent>
+  +promote_waitlisted(): list<Enrollment>
+  +apply_config(config): list<DomainEvent>
+  +cancel_event(now): list<DomainEvent>
+  +next_sequence(): int
+}
+
+class Enrollment {
+  +id: int
+  +event_id: int
+  +user_id: int
+  +status: EnrollmentStatus
+  +source: EnrollmentSource
+  +created_at: datetime
+  +confirmed_at: datetime [0..1]
+  +cancelled_at: datetime [0..1]
+  +cancel_reason: str [0..1]
+  --
+  +is_active(): bool
+  +confirm(now)
+  +cancel(reason, now)
+}
+
+class EnrollmentHistory {
+  +id: int
+  +enrollment_id: int
+  +previous_status: EnrollmentStatus [0..1]
+  +new_status: EnrollmentStatus
+  +actor_id: int
+  +reason: str [0..1]
+  +occurred_at: datetime
+}
+
+abstract class DomainEvent <<immutable>> {
+  +message_id: UUID
+  +event_id: int
+  +event_sequence: int
+  +schema_version: int
+  +occurred_at: datetime
+  +enrollment_id: int
+  +user_id: int
+}
+
+class ParticipantEnrolled
+class ParticipantWaitlisted
+class PromotedFromWaitlist
+class EnrollmentCancelled {
+  +previous_status: EnrollmentStatus
+  +reason: str
+}
+
+SeatPool "1" *-- "0..*" Enrollment : zapisy na wydarzenie
+Enrollment "1" *-- "1..*" EnrollmentHistory : przejścia statusów
+SeatPool --> PoolStatus
+Enrollment --> EnrollmentStatus
+Enrollment --> EnrollmentSource
+SeatPool ..> DomainEvent : tworzy\n(po nadaniu id zapisu)
+
+DomainEvent <|-- ParticipantEnrolled
+DomainEvent <|-- ParticipantWaitlisted
+DomainEvent <|-- PromotedFromWaitlist
+DomainEvent <|-- EnrollmentCancelled
+
+note right of SeatPool
+Lokalna projekcja wydarzenia z M2.
+Inwarianty:
+0 <= confirmed_count <= capacity
+waitlisted_count <= waitlist_limit (jeśli jest)
+OPEN: brak wolnych miejsc, gdy ktoś czeka
+liczniki = liczba aktywnych zapisów
+end note
+
+note right of Enrollment
+Jeden aktywny zapis (CONFIRMED/WAITLISTED)
+na parę (event_id, user_id).
+Kolejka FIFO według id.
+CANCELLED jest stanem końcowym.
+user_id i actor_id pochodzą z JWT modułu 1,
+moduł 4 nie ma klasy User.
+end note
+@enduml

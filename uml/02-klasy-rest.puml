@@ -1,0 +1,67 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+hide empty members
+title Moduł 4: warstwy i główne klasy
+package api {
+ class EnrollmentRouter
+ class InternalPoolRouter
+}
+package application {
+ class EnrollmentCommandService {
+   +enroll(command)
+   +cancel(command)
+   +apply_pool_config(command)
+ }
+ class EnrollmentQueryService
+ interface UnitOfWork {
+   +seat_pools
+   +enrollments
+   +idempotency
+   +outbox
+   +commit()
+ }
+ interface NotificationPublisher {
+   +deliver(message): DeliveryResult
+ }
+}
+package domain {
+ class SeatPool {
+   +capacity
+   +confirmed_count
+   +waitlisted_count
+   +event_sequence
+   +enroll()
+   +promote()
+   +release()
+ }
+ class Enrollment {
+   +id
+   +user_id
+   +status
+ }
+ class DomainEvent
+}
+package infrastructure {
+ class SqlAlchemyUnitOfWork
+ class OutboxRelay
+ class RestNotificationPublisher
+ class ReconciliationJob
+}
+EnrollmentRouter --> EnrollmentCommandService
+EnrollmentRouter --> EnrollmentQueryService
+InternalPoolRouter --> EnrollmentCommandService
+EnrollmentCommandService --> UnitOfWork
+EnrollmentCommandService --> SeatPool
+SeatPool "1" -- "0..*" Enrollment
+EnrollmentCommandService ..> DomainEvent : po nadaniu id
+SqlAlchemyUnitOfWork ..|> UnitOfWork
+RestNotificationPublisher ..|> NotificationPublisher
+OutboxRelay --> NotificationPublisher
+OutboxRelay --> SqlAlchemyUnitOfWork
+note right of OutboxRelay
+  Jeden aktywny worker w MVP.
+  Kolejność event_sequence per event_id.
+  HTTP poza transakcją biznesową.
+end note
+@enduml

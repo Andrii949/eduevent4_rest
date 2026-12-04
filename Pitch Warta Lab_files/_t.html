@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<!-- saved from url=(0092)https://cbca743d-51a2-4ea0-9ed6-74c056bb43d2.frame.claudeusercontent.com/_f/1795867356-80b7/ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><!-- frame-runtime --><script>window.__FRAME_PREAMBLE={"v":1,"cred":"cookie","capabilities":{"artifact":"artifact.qX3cvjCP.js","assets":"assets.DblGe3uy.js","call":"call.CVoYmyGP.js","comments":"comments.JKEzJr0r.js","db":"db.DM2o29RC.js","desktop":"desktop.CXuIZ5Ts.js","dictation":"dictation.CVPpurMy.js","downloads":"downloads.D-I3pnXD.js","embed":"embed.vMwZNoAB.js","endpoints":"endpoints.BklHYiLS.js","files":"files.C9J360vx.js","mcp":"mcp.BUJKV3_8.js","network":"network.B5UA9Su4.js","paste":"paste.40xLJMHt.js","permissions":"permissions.D-Yk9Ucs.js","reads":"reads.B0yO7GRe.js","room":"room.DIwoe5_k.js","sample":"sample.D65_io2g.js","self":"artifact.qX3cvjCP.js","tts":"tts.qQVZyRWb.js","user":"user.BcLAVLEd.js"},"transforms":"_transforms.R35v8CiB.js","comments":"_comments.DDjwUq_M.js","translate":"_translate.C4pk4W1g.js"}                                                                                                                                                        </script><script>(function(){"use strict";function or(t){return t==="cookie"||t==="query"?t:void 0}function ar(t){return typeof t=="number"&&Number.isSafeInteger(t)&&t>0?t:void 0}var Fn=3e5;function ir(t,e){try{const r=t("navigation")[0],o=[r.responseStart,r.redirectEnd-r.redirectStart,r.domContentLoadedEventStart,e(),r.connectEnd-r.domainLookupStart,r.responseStart-r.requestStart];r.requestStart>0||(o.length=4);for(let a=0;a<o.length;a++)if(o[a]>=0&&o[a]<=3e5)o[a]=o[a]|0;else{if(a<4)return;o.length=4}return o}catch{return}}var sr=["light","dark","system"];function lr(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_init;return e!==null&&typeof e=="object"}function cr(t){return t!==null&&typeof t=="object"&&t.__frame_size_poke===!0}function ur(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_host_visible;return e!==null&&typeof e=="object"&&typeof e.visible=="boolean"}function fr(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_theme;if(e===null||typeof e!="object")return!1;const r=e.theme;return typeof r=="string"&&sr.includes(r)}var dr=["ok","empty","snapshot_error","snapshot_timeout","unclonable","oversize","unavailable","restore_error","withheld"],pr=["TypeError","RangeError","ReferenceError","SyntaxError","DataCloneError","QuotaExceededError","AbortError","TimeoutError","SecurityError","Error","other"];function hr(t){return typeof t=="string"&&pr.includes(t)?t:"other"}var mr=Object.freeze({until:null,now:!1}),vr="__claude_hot",yr="__claude_hot_in",_r=/^__claude_hot(?:_in)?(?::|$)/,tt=/^[0-9a-z]{1,32}$/,rt=t=>t===void 0?vr:"__claude_hot:"+t,Le=t=>t===void 0?yr:"__claude_hot_in:"+t;function gr(t,e){const r=[];for(let o=0;o<t.length;o++){const a=t.key(o);a!==null&&a!==e&&_r.test(a)&&r.push(a)}for(const o of r)t.removeItem(o)}function wr(t){try{const e=JSON.parse(t)?.tab;return typeof e=="string"&&tt.test(e)?e:void 0}catch{return}}function br(t){let e=null;try{e=Y(JSON.parse(t)?.hot)}catch{return null}return e===null||typeof e.k!="string"||!tt.test(e.k)?null:ye(e.g)?{k:e.k,g:e.g}:{k:e.k}}var In=262144,Er=5e3,St=/^[a-z0-9._:-]{1,64}$/,Sr=["none","hot-restart","hard-reload"],kr=["asset","doc","added","removed"],Rr=1500,Tr=/^[0-9a-f]{64}$/;function Y(t){return t!==null&&typeof t=="object"?t:null}function ye(t){return typeof t=="number"&&Number.isInteger(t)&&t>=0&&t<2**31}function kt(t){return t===void 0||typeof t=="number"&&Number.isFinite(t)}function Ar(t){return t===void 0||typeof t=="string"&&St.test(t)}function Rt(t){const e=Y(t);return e!==null&&(e.until===null||typeof e.until=="number"&&Number.isFinite(e.until))&&typeof e.now=="boolean"}function nt(t){const e=Y(t);return e!==null&&typeof e.ver=="string"&&e.ver.length<=128&&kt(e.seq)&&typeof e.handoff=="string"&&dr.includes(e.handoff)&&Ar(e.note)}function Tt(t){const e=Y(t);return e!==null&&ye(e.gen)&&(e.phase==="final"||e.phase==="pending")&&(e.from===null||nt(e.from))}function Or(t){const e=Y(t);return e!==null&&e.kv===1&&ye(e.gen)&&nt(e.from)&&Object.hasOwn(e,"data")}function Lr(t){const e=Y(t);return e!==null&&e.__frame_hot_snapshot===!0&&ye(e.gen)&&typeof e.timeoutMs=="number"&&e.timeoutMs>=0&&e.timeoutMs<=6e4&&(e.handoff===void 0||typeof e.handoff=="boolean")&&(e.deadline===void 0||Rt(e.deadline))&&kt(e.seq)&&(e.note===void 0||typeof e.note=="string")&&(e.key===void 0||typeof e.key=="string")}function Mr(t){const e=Y(t);return e!==null&&e.__frame_hot_start===!0&&ye(e.gen)&&nt(e.from)}function Pr(t){return typeof t=="string"&&t.length>=1&&t.length<=128}function At(t){return Y(t)!==null&&!Array.isArray(t)}function Nr(t){const e=Y(t);return e!==null&&e.__frame_cap_grant===!0&&typeof e.cap=="string"&&Pr(e.ver)&&(e.grant===void 0||At(e.grant))&&(e.budgets===void 0||At(e.budgets)&&Object.values(e.budgets).every(Number.isFinite))&&(e.brokerGen===void 0||ye(e.brokerGen))}function Cr(t){const e=Y(t);return e!==null&&e.__frame_cap_rewired===!0&&(e.caps===void 0||Array.isArray(e.caps)&&e.caps.every(r=>typeof r=="string"))&&(e.brokerGen===void 0||ye(e.brokerGen))}function Ke(t){const e=Y(t);return e!==null&&typeof e.ver=="string"&&e.ver.length<=128&&Number.isFinite(e.seq)}function Ot(t){if(t==null||typeof t=="string")return!0;const e=Y(t);return e!==null&&typeof e.doc=="string"&&typeof e.profile=="string"}function Fr(t){const e=Y(t);return e!==null&&typeof e.path=="string"&&kr.includes(e.kind)&&Ot(e.from)&&Ot(e.to)}function Ir(t){return t===null?null:Object.freeze(t.filter(Fr))}function Hr(t){const e=Y(t);return e!==null&&e.__frame_hot_update===!0&&Number.isFinite(e.id)&&Ke(e.from)&&Ke(e.to)&&(e.changed===null||Array.isArray(e.changed))&&Sr.includes(e.required)&&Rt(e.deadline)&&typeof e.verdictTimeoutMs=="number"&&e.verdictTimeoutMs>=0&&e.verdictTimeoutMs<=6e4&&(e.preflight===void 0||typeof e.preflight=="string"&&Tr.test(e.preflight))}function jr(t){const e=Y(t);return e!==null&&e.__frame_hot_readdress===!0&&Ke(e.from)&&Ke(e.to)}var _e=/^[\w.-]+\.js$/;function qr(t,e,r){return r?"inert":typeof e=="string"&&_e.test(e)?t?[e]:"inert":t?"inert":"framed"}var Lt=Object.freeze({[Symbol("claude.hot.restart")]:!0});function Mt(t,e){let r;try{r=t??sessionStorage}catch{return null}const o=rt(e?.k),a=Le(e?.k);let l=null;try{l=r.getItem(o)}catch{}try{r.removeItem(o)}catch{}try{gr(r,a)}catch{}let c=null;if(l!==null&&!(e!==null&&e.g===void 0))try{const d=JSON.parse(l);Or(d)&&(e===null||d.gen===e.g)&&(c=d)}catch{}if(c===null)try{r.removeItem(a)}catch{}return c}function Pt(){const t=/^\/_f\/([^/]{1,128})\//.exec(location.pathname);return t?t[1]:""}var Br=/^[^/\\?#]{1,128}$/,ot=t=>Br.test(t)&&t!=="."&&t!=="..";function Nt(t,e,r){const o=new URL(t),a="/_f/"+e+"/";if(!e||!o.pathname.startsWith(a)||!ot(r))return null;const l=o.search.slice(1).split("&").filter(c=>!/^__frame_t(?:=|$)/.test(c)).join("&");return o.origin+"/_f/"+r+"/"+o.pathname.slice(a.length)+(l?"?"+l:"")+o.hash}var ze="{}";function Me(t){if(!t)return null;const e={ver:t.ver,handoff:t.handoff};return t.seq!==void 0&&(e.seq=t.seq),t.note!==void 0&&(e.note=t.note),e}function Ct(t,e){return t!==null&&t.note===void 0&&e?.note!==void 0?{...t,note:e.note}:t}function Ft(t){const e=t?.k;return e!==null&&typeof e=="object"?e:void 0}function Dr(t,e,r,o=null){const a=setTimeout,l=clearTimeout,c=queueMicrotask,d=performance.now.bind(performance),N=new TextEncoder;let C=null,R=null;try{C=history,R=C.replaceState.bind(C)}catch{}const _=(...n)=>{try{console.warn(...n)}catch{}};let M=Pt(),A=null;try{A=sessionStorage}catch{}const w={storage:A,fetch:typeof fetch=="function"?fetch.bind(globalThis):null,entry:location.origin+location.pathname+location.search,ver:M,priors:[],key:o?.k};let I=o?.k;const H=typeof requestAnimationFrame=="function"?requestAnimationFrame:n=>a(()=>n(d()),16);let m=e?.data??{},Z=Me(e?.from),K=e?.gen??0,J=e!==null,B=!1,D=!1,W=null,ae=!1;const pe=new AbortController;let he=null,F=null,b=null,j=!1,z=()=>{};const $=new Promise(n=>{z=n});let ee=!1,be=!1,me=!1,s,h=null,g=null,T=!1,U=!1,q=!1,x=!1;const ie=n=>{for(const u of[rt(n),Le(n)])try{A?.removeItem(u)}catch{}},G=(n,u)=>{try{u!==null&&r.post(n,u)}catch{}},Ye=()=>q||=T&&(F===null||U),oe=()=>{const n={__frame_hot:!0,ready:F!==null,accept:b!==null,demand:!0};x=!q,x&&(n.booting=!0),ee&&(n.readData=!0),me&&(n.threw=!0),h?.assess&&(n.preflight=!0),G(n,W)};let Ie=!1,He=!1,ve=!1,se=0,je=!1;const qe=()=>{Ie||!ae||ve||(Ie=!0,G({__frame_reveal_hold:!0},"*"))},Be=()=>new Promise(n=>{let u,f=0;const y=O=>{if(u===void 0)u=O;else if(O!==u||++f>=8){n();return}try{H(y)}catch{n()}};try{H(y)}catch{n()}}),Ee=()=>{ve||(se=d()),ve=!0,G({__frame_reveal_ready:!0},"*")},Se=n=>{He||(He=!0,n.then(u=>{if(u===!1)return;let f=null;try{f=h?.settle?.()??null}catch{}return(f===null?Be():new Promise(y=>{a(y,50),Promise.resolve(f).then(y,y)}).then(Be)).then(Ee)}))},Je=()=>{if(je||!ve)return;je=!0;const n=()=>{try{h?.afterReveal?.()}catch{}};n(),Be().then(()=>{n(),Ee()})},ke=(n=!1)=>{if(j||F===null||!J||!D)return;j=!0;const u=F,f=m;c(()=>{let y;try{y=u(f)}catch(L){throw z(!1),L}let O=!1;try{O=typeof y?.then=="function"}catch{}if(!O){z(!0);return}Promise.resolve(y).then(()=>z(!0),L=>{z(!1),c(()=>{throw L})})}),Se(n?$:r.dcl.then(()=>$))},Re=n=>typeof n=="string"&&St.test(n)?n:void 0,le=n=>{const u={__frame_hot_restart:!0},f=Re(n?.note);f!==void 0&&(u.note=f),n?.required==="hard-reload"&&(u.required="hard-reload"),G(u,W)},De=Object.freeze({get data(){return D||(be=!0),!J&&!ee&&(ee=!0,D&&oe()),m},get from(){return Z},get gen(){return K},signal:pe.signal,snapshot(n){typeof n=="function"&&(he=n)},ready(n){typeof n!="function"||F!==null||(F=n,qe(),oe(),B&&G({__frame_hot_ready:!0,gen:K},W),ke())},accept(n){typeof n=="function"&&(b=n,oe())},restart(n){const u={note:n?.note,required:n?.required};if(D){le(u);return}const f=s;s={note:Re(f?.note)??u.note,required:f?.required==="hard-reload"||u.required==="hard-reload"?"hard-reload":void 0}}}),Ue=()=>{if(g===null||h===null||p>=0&&!re)return;const[n,u]=g;g=null;try{h.afterStart(n,u,ve?d()-se:void 0)}catch{}},Xe=(n,u,f)=>{n.then(y=>{y!==!1&&(g=[u,f],Ue())})},xe=n=>{e!==null&&be&&(ee=!0),m={},Z=null,K=0;try{A?.removeItem(Le(o?.k))}catch{}e!==null&&!n&&Se(r.dcl.then(()=>F!==null?$:void 0))},i=()=>{Se(r.dcl.then(()=>F!==null?$:void 0)),Xe(r.dcl,Ft(e),!1)};try{addEventListener("error",()=>{me||F!==null||(me=!0,oe())})}catch{}const v=()=>{a(()=>{!q&&Ye()&&x&&oe()},0)};try{T=document.readyState==="complete",T||addEventListener("load",()=>{T=!0,v()},{once:!0})}catch{T=!0}Ye(),$.then(()=>{U=!0,v()});let p=-1,E,te,V=!0,re=!1,_t,Qe=null;const gt=n=>{const u=Qe===null;Qe=V&&n[0]!=="withheld"?n:["withheld",n[1],ze];let f=n[0];if(V&&f!=="withheld"){const O={ver:M,handoff:f};E!==void 0&&(O.seq=E),te!==void 0&&(O.note=te);try{if(A===null)throw new Error("no storage");A.setItem(rt(I),'{"kv":1,"gen":'+p+',"from":'+JSON.stringify(O)+(_t!==void 0?',"k":'+JSON.stringify(_t):"")+',"data":'+(f==="ok"?n[2]:ze)+"}")}catch{f="unavailable"}}else{f="withheld",ie(I);try{h?.release?.()}catch{}}const y={__frame_hot_snapshotted:!0,gen:p,handoff:f,bytes:n[1]};n[3]!==void 0&&(y.errName=n[3]),G(y,W),u&&(f==="snapshot_error"||f==="unclonable"||f==="oversize")&&_("claude.hot: snapshot",f,n[3])},Te=n=>{try{return hr(n?.name)}catch{return"other"}},Ae=(n,u,f=0)=>gt(u===void 0?[n,f,ze]:[n,f,ze,Te(u)]),Rn=n=>{if(n.gen<=p)return;const u=p>=0;if(p=n.gen,E=n.seq,te=Re(n.note),typeof n.key=="string"&&tt.test(n.key)&&n.key!==I&&(ie(I),I=n.key),V&&=n.handoff!==!1,u){Qe!==null?gt(Qe):re&&G({__frame_hot_held:!0,gen:p},W);return}pe.abort();const f=Object.freeze({handoff:V,timeoutMs:n.timeoutMs,deadline:n.deadline??mr}),y=he,O=()=>{if(V)try{_t=h?.capture()}catch{}if(y===null){Ae("empty");return}let S=!1;const X=a(()=>{S||(S=!0,Ae("snapshot_timeout"))},Math.max(0,f.timeoutMs));Promise.resolve().then(()=>y(f)).then(Oe=>{if(S)return;S=!0,l(X);let ce;try{ce=JSON.stringify(Oe)}catch(wt){Ae("unclonable",wt);return}if(typeof ce!="string"){Ae("unclonable");return}let ue=ce.length;try{ue=N.encode(ce).length}catch{}if(ue>262144){Ae("oversize",void 0,ue);return}gt(["ok",ue,ce])},Oe=>{S||(S=!0,l(X),Ae("snapshot_error",Oe))})};let L=null;try{L=h?.holdForIme()??null}catch{}if(L===null)O();else{re=!0,G({__frame_hot_held:!0,gen:p},W);const S=()=>{re=!1,O()};L.then(S,S)}},Tn=n=>{if(!B||J||F===null||n.gen!==K)return;let u=null;try{u=Mt(A,o&&{k:o.k,g:n.gen})}catch{}if(u!==null&&u.gen!==n.gen){u=null;try{A?.removeItem(Le(o?.k))}catch{}}m=u?.data??{},Z=Ct(Me(u?.from??n.from),Me(n.from)),u!==null&&(K=u.gen),J=!0,B=!1,Xe($,Ft(u),!0),ke(!0)},er=n=>{const u=M,f=w.entry;let y="",O,L=null;try{if(y=location.href,O=C.state,L=Nt(y,u,n),L!==null)if(R(O,"",L),location.pathname.startsWith("/_f/"+n+"/"))L=location.href;else return{failed:"navigate event canceled"}}catch(S){return{failed:Te(S)}}M=w.ver=n,w.priors.push(u)>8&&w.priors.splice(1,1);try{w.entry=Nt(f,u,n)??f}catch{}return[L,u,f,y,O]},An=({from:n,to:u})=>{let f,y;if(!ot(u.ver))f="adopt_failed",y="not a version path segment";else if(u.ver===M)f="adopted";else if(!M||n.ver!==M)f="stale";else{const L=er(u.ver);"failed"in L?(f="adopt_failed",y=L.failed):f=L[0]===null?"adopt_skipped":"adopted"}y!==void 0&&_(`claude.hot: could not move this page's URL to its new version folder /_f/${u.ver}/ (${y})`);const O={__frame_hot_readdressed:!0,to:u.ver,at:M,outcome:f};G(O,W)};let Ze=0;const On=n=>{const u=b;if(u===null||n.id<=Ze)return;Ze=n.id;const f=h?.assess;if(n.preflight===void 0||f===void 0){tr(n,u);return}let y=!1;const O=X=>{y||(y=!0,l(S),n.id===Ze&&tr(n,u,X))},L=()=>O(f.timeout(n)),S=a(L,Rr+100);f.run(n,window).then(O,L)},tr=(n,u,f)=>{let y,O=!1,L=!1,S,X,Oe=null;const ce=P=>{if(L)return!1;if(S!==void 0&&S!==P)return _(`claude.hot: u.${P}() ignored - u.${S}() was called first`),!1;const fe=S===void 0;return S=P,fe},ue=P=>{S="restart",_(`claude.hot: ${P} - restarting`)},wt=()=>{if(!ce("adopt")||n.id!==Ze)return;const P=n.to.ver;if(et.required!=="none"){ue(`u.adopt() needs required 'none', it is '${et.required}'`);return}if(!ot(P)){ue("u.adopt() cannot address this version");return}if(!M||P===M)return;const fe=er(P);if("failed"in fe){X="adopt_failed",ue(`adopt_failed ${fe.failed}; URL not changed`);return}const[ne,Et,Pn,nr,Nn]=fe;ne===null?(X="adopt_skipped",_(`claude.hot: adopt_skipped - page already left /_f/${Et}/; URL not changed, update still applied`)):X="adopted",Oe=()=>{if(M===P){if(ne!==null)try{if(location.href!==ne)_("claude.hot: adopt_revert_skipped - update not applied; URL left where the page navigated");else{if(R(Nn,"",nr),location.href!==nr){_("claude.hot: adopt_revert_failed navigate event canceled - URL still at the new version");return}X="adopt_reverted",_("claude.hot: adopt_reverted - adopt() was called but the handler threw; URL restored")}}catch(Cn){_(`claude.hot: adopt_revert_failed ${Te(Cn)} - URL still at the new version`);return}M=w.ver=Et,w.entry=Pn,w.priors[w.priors.length-1]===Et&&w.priors.pop(),ne===null&&(X=void 0)}}},et=Object.freeze({from:{ver:n.from.ver,seq:n.from.seq},to:{ver:n.to.ver,seq:n.to.seq},changed:Ir(n.changed),required:n.required,deadline:n.deadline,adopt:wt,defer(){return ce("defer")&&et.deadline.now&&ue("u.defer() past the deadline"),Lt},restart(P){return ce("restart"),S==="restart"&&!L&&(y??=Re(P?.note),O||=P?.required==="hard-reload"),Lt},...f?.update}),Ln=(P,fe)=>{L=!0,P==="threw"?(Oe?.(),y??=Te(fe).toLowerCase()):S===void 0&&_(P==="timeout"?"claude.hot: accept handler did not answer in time - restarting":"claude.hot: accept handler settled without defer/restart/adopt - restarting");const ne={__frame_hot_verdict:!0,id:n.id};ne.verdict=P==="threw"||S===void 0||S==="restart"?"restart":S==="adopt"?"applied":"deferred",ne.verdict==="restart"&&(O&&(ne.required="hard-reload"),y!==void 0&&(ne.note=y)),X!==void 0&&(ne.verdict==="applied"||X!=="adopted")&&(ne.adopt=X),G(Object.assign(ne,f?.verdict),W)};let rr=!1;const bt=(P,fe)=>rr?!1:(rr=!0,l(Mn),Ln(P,fe),!0),Mn=a(()=>bt("timeout"),n.verdictTimeoutMs);Promise.resolve().then(()=>u(et)).then(()=>bt("settled"),P=>{!bt("threw",P)&&S==="adopt"&&le({note:Te(P).toLowerCase()}),_("claude.hot: accept",Te(P))})};try{t.hot===void 0&&Object.defineProperty(t,"hot",{value:De,writable:!1,configurable:!1,enumerable:!1})}catch{}return{hot:De,boot:w,afterConnect(){ae=!0,(e!==null||F!==null)&&qe()},onInit(n,u){W=u,D=!0;const f=Tt(n)?n:null;f?.phase==="final"&&e!==null&&e.gen===f.gen?(J=!0,Z=Ct(Z,Me(f.from)),i()):(B=f?.phase==="pending",xe(B),J=!B,K=f?.gen??0,Z=Me(f?.from)),oe(),x&&a(()=>{q||(q=!0,oe())},Er),B&&F!==null&&G({__frame_hot_ready:!0,gen:K},u),s!==void 0&&(le(s),s=void 0),ke()},onNoInit(){D=!0,xe(!1),J=!0,ke()},onShell(n){return n?.__frame_revealed===!0?(Je(),!1):Lr(n)?(Rn(n),!0):Mr(n)?(Tn(n),!0):Hr(n)?(On(n),!0):jr(n)?(An(n),!0):!1},attachExtras(n){h=n,Ue(),n.assess&&oe()},inSlot:()=>Le(I)}}var Ur=256;function at(t,e,r){for(const o of t)r(o)&&t.delete(o);t.size>=Ur&&!t.has(e)&&t.delete(t.values().next().value),t.add(e)}function Pe(t,e,r,o){try{const a=t[e];if(typeof a!="function")return;t[e]=function(...l){if(o){let d;try{d=o(this)}catch{}if(d!==void 0)return d}const c=a.apply(this,l);try{r?.(this)}catch{}return c}}catch{}}var xr=()=>{},it;function Kr(){if(it)return it;const t={media:new Set,contexts:new Set,wakeLocks:new Set,gate:null,refuse:null,onStart:null,onStop:null};it=t;const e=c=>t.gate?.(c),r=c=>{t.onStop?.(c)},o=window.HTMLMediaElement?.prototype;o&&(Pe(o,"play",c=>{at(t.media,c,d=>d.paused),t.onStart?.(c)},e),Pe(o,"pause",r));const a=window.AudioContext,l=window.AudioNode?.prototype;a&&l&&(Pe(l,"connect",c=>{const d=c.context;d instanceof a&&(at(t.contexts,d,N=>N.state==="closed"),t.onStart?.(d))}),Pe(a.prototype,"resume",void 0,e),Pe(a.prototype,"suspend",r));try{const c=window.WakeLock?.prototype,d=c?.request;c&&typeof d=="function"&&(c.request=function(...N){if(t.refuse)return t.refuse();const C=d.apply(this,N);return Promise.resolve(C).then(R=>{at(t.wakeLocks,R,_=>_.released),t.onStart?.(R)},xr),C})}catch{}return t}function zr(t){let e=window;for(let r=0;e.parent&&e.parent!==e&&r<8;r++)if(e=e.parent,t(e))return!0;return!1}function Wr(){let t=null;const e=()=>t??parent,r=o=>t?o===t:zr(a=>a===o);return{post(o,a){if(t){e().postMessage(o,a);return}let l=parent;for(let c=0;c<8&&(l.postMessage(o,a),!(!l.parent||l.parent===l));c++)l=l.parent},on(o){const a=l=>{const c=l.source;r(c)&&o(l.data,l.origin,l.isTrusted,()=>{t??=c})};return addEventListener("message",a),()=>removeEventListener("message",a)},port:o=>({post(a,l){if(l?.activation){e().postMessage(a,{targetOrigin:o,includeUserActivation:!0,...l.transfer&&{transfer:l.transfer}});return}if(l?.transfer){e().postMessage(a,o,l.transfer);return}e().postMessage(a,o)},on(a,l){const c=d=>{r(d.source)&&d.origin===o&&a(d.data,d)};return addEventListener("message",c,l),()=>removeEventListener("message",c,l)}})}}function $r(){const t={post:()=>{},on:()=>()=>{}};return{...t,port:()=>t}}var Gr=500,Vr=2e4,Yr="data-token-reads",Jr="data-frame-refused-watch",Xr="data-frame-unsupported",Qr=/(?:^|\s)stylesheet(?:\s|$)/i;function Zr(t,e){let r="";if(t instanceof HTMLScriptElement?r=t.src:t instanceof HTMLLinkElement&&Qr.test(t.rel)&&(r=t.href),!r)return null;try{const o=new URL(r);return o.origin===location.origin&&o.pathname.startsWith(e)?o.origin+o.pathname:null}catch{return null}}function en(t,e,r){if(!t||e!=="query")return;const o="/_f/"+t+"/";document.documentElement.setAttribute(Jr,"");const a=location.href,l=fetch,c=setTimeout,d={method:"HEAD",cache:"no-store",credentials:"same-origin"},N=w=>w.ok||w.status===304;let C=!1,R=!1;const _=()=>removeEventListener("error",A,!0),M=async w=>{const I=await l(w,d);if(N(I))R=!0;else if(I.status===403){const H=await l(a,d);if(N(H)){const m=(await l(w,d)).status;m===403?(R=!0,document.documentElement.setAttribute(Xr,""),r()):m<500&&(R=!0)}else H.status>=400&&H.status<500&&(R=!0)}},A=w=>{if(R||C)return;if(document.documentElement.hasAttribute(Yr)){R=!0,_();return}const I=Zr(w.target,o);I&&(C=!0,c(()=>{M(I).catch(()=>{}).finally(()=>{C=!1,R&&_()})},Gr))};addEventListener("error",A,!0),addEventListener("load",_,{once:!0}),c(_,Vr)}var It="__frame_scroll",Ht="__frame_scroll_framed",tn=150,rn=310,nn=160,on=3e4,jt="p,h1,h2,h3,h4,h5,h6,li,pre,blockquote,tr,dt,dd,figcaption,summary",qt=()=>innerWidth<=rn&&innerHeight<=nn,Bt=t=>{const e=document.createTreeWalker(t,NodeFilter.SHOW_TEXT);let r="";for(;r.length<600&&e.nextNode();)r+=e.currentNode.nodeValue.slice(0,600-r.length);const o=r.replace(/\s+/g," ").trim().slice(0,120);let a=2166136261;for(let l=0;l<o.length;l++)a=Math.imul(a^o.charCodeAt(l),16777619);return o.length>11?a>>>0||1:0},Dt=t=>{for(let e=t;e&&e!==document.scrollingElement;e=e.parentElement){const r=getComputedStyle(e).position;if(r==="fixed"||r==="sticky"||e!==t&&e.scrollTop)return!1}return!0},an=()=>{const t=[],e=[];try{for(let r=0;r<16;r++){const o=document.elementFromPoint(innerWidth/(r%2?4:2),innerHeight*(r>>1)/8+1);let a=o?.closest(jt)??o;for(;a&&!a.matches(jt)&&![...a.childNodes].some(c=>c.nodeType===3&&c.nodeValue?.trim());)a=a.parentElement;const l=a&&!e.includes(a)?Bt(a):0;l&&!t.some(c=>c[0]===l&&c[2]===a.tagName)&&Dt(a)&&(e.push(a),t.push([l,Math.round(a.getBoundingClientRect().top),a.tagName]))}}catch{}return t.sort((r,o)=>+(r[1]<0)-+(o[1]<0)),t.length?t.slice(0,3):void 0},sn=t=>{try{for(const[e,r,o]of t.a??[]){const a=document.getElementsByTagName(o);let l;for(let d=0;d<a.length&&a.length<5e3;d++)Bt(a[d])===e&&(l=l===void 0||l?.contains(a[d])?a[d]:null);const c=l?.getBoundingClientRect();if(c?.height&&l.checkVisibility?.()!==!1&&Dt(l)&&isFinite(r))return Math.max(0,Math.round(scrollY+c.top-r))}}catch{}return t.y};function ln(){try{const t=location.ancestorOrigins;return t&&(origin==="null"||t[0]!==origin)?{frame:null}:{frame:frameElement??null,nested:t&&t[1]===origin}}catch{return{frame:null}}}function cn(t){const e=t===void 0?It:It+":"+t,{frame:r,nested:o}=ln(),a=r!==null,l=()=>{try{return r.inert===!0||(o??!!r?.ownerDocument.defaultView?.frameElement)}catch{return!0}};let c;const d=()=>{if(c===void 0)try{c=location.pathname.replace(/^\/_f\/[^/]{1,128}\//,"")}catch{c=null}return c};let N;try{N=/^\/_f\/[^/]+\/(.*?)(index\.html)?$/.exec(location.pathname)?.[1]||void 0}catch{}let C=0,R=!1,_=!1,M=!1,A={y:0},w=null;const I=b=>{try{if(!a){sessionStorage.setItem(e,JSON.stringify({...b,p:N}));return}const j=d();j!==null&&!l()&&sessionStorage.setItem(Ht,JSON.stringify({...b,p:j}))}catch{}},H=b=>{if(clearTimeout(C),w===null)return;const j=w;w=null,I({y:j,a:b&&j>0?an():void 0})},m=()=>{if(R){R=!1;return}_=!0,w=scrollY,clearTimeout(C),C=setTimeout(H,tn,!0)};try{addEventListener("scroll",m,{passive:!0}),addEventListener("pagehide",()=>H())}catch{}let Z=!1;const K=()=>{if(a&&l())return null;const b=a?Ht:e;let j;try{j=sessionStorage.getItem(b)}catch{return null}if(j===null)return null;let z;try{z=JSON.parse(j)}catch{z=null}const{y:$,a:ee,p:be}=z??{};if(!(typeof $=="number"&&Number.isFinite($)&&$>=0)){try{sessionStorage.removeItem(b)}catch{}return null}if(be!==(a?d():N))return Z=!0,null;const me=s=>Array.isArray(s)&&typeof s[0]=="number"&&Number.isFinite(s[1])&&typeof s[2]=="string";return{y:$,a:Array.isArray(ee)&&ee.length<4&&ee.every(me)?ee:void 0}};let J=!1,B=-1;const D=b=>{try{const j=scrollY,z=sn(b);scrollTo({top:z,left:0,behavior:"instant"}),A=qt()?b:{y:z,a:b.a},M=!0,clearTimeout(C),w=null,I(A),B=scrollY,B!==j&&(R=!0);const $=z!==b.y&&document.readyState!=="complete";(B!==z||$)&&!J&&(J=!0,addEventListener("load",()=>{try{scrollY===B&&D(K()??A)}catch{}},{once:!0}))}catch{}},W=()=>{try{return!!location.hash}catch{return!0}};let ae=!1;const pe=()=>{try{if(ae||!qt())return;ae=!0;const b=Date.now(),j=()=>{try{removeEventListener("resize",j)}catch{}Date.now()-b>on||_||W()||D(K()??A)};addEventListener("resize",j)}catch{}};let he=!1,F=!1;return{short:()=>J,restore(){if(he)return;if(he=!0,!a&&!innerHeight&&addEventListener("resize",()=>document.readyState==="complete"&&document.querySelector(":target")?.scrollIntoView({behavior:"instant"}),{once:!0}),K()===null&&(a||Z)){I({y:0});return}if(W())return;const b=K();b!==null&&(D(b),pe())},promoted(){if(F||(F=!0,W()))return;const b=K();b!==null?(D(b),pe()):M&&D(A)}}}function un(t,e,r,o){let a=null;try{a=window.trustedTypes?.createPolicy("frame-runtime",{createScriptURL:N=>N})??null}catch{}const l=window.Worker,c=l?.prototype,d=Object.freeze({Worker:l,workerOn:c?.addEventListener,workerPost:c?.postMessage,workerTerminate:c?.terminate,fetch:window.fetch.bind(window),preventDefault:Event.prototype.preventDefault,now:Date.now,policy:a,origins:e});r(t).then(N=>N?.bootTopLevel?N.bootTopLevel(d,o):o.settle()).catch(()=>o.settle())}var Hn="modulepreload",jn=function(t){return"/"+t},qn={},Bn=function(e){return e.pathname.endsWith(".css")},Dn=function(e,r,o){if(r in e)return e[r];const a=o();if(!a){e[r]=void 0;return}const l=a.then(()=>{e[r]=void 0},c=>{throw e[r]=void 0,c});return e[r]=l,l},fn=function(e,r,o){let a=Promise.resolve();function l(c){const d=new Event("vite:preloadError",{cancelable:!0});if(d.payload=c,window.dispatchEvent(d),!d.defaultPrevented)throw c}return a.then(c=>{for(const d of c||[])d.status==="rejected"&&l(d.reason);return e().catch(l)})},dn=window===top,Ut=Object.getOwnPropertyDescriptor(window,"claude"),We=qr(dn,window.__FRAME_PREAMBLE?.topLevel,Ut?.writable===!1),st=typeof We=="object"&&We[0],k=st?$r():Wr();(function(){const t=Object.defineProperty,e=globalThis,r=["RTCPeerConnection","webkitRTCPeerConnection","RTCDataChannel","RTCIceCandidate","RTCSessionDescription","RTCRtpSender","RTCRtpReceiver"];let o=0;for(let a=0;a<r.length;a++){const l=r[a];try{t(e,l,{value:void 0,writable:!1,configurable:!1})}catch{try{delete e[l]}catch{}try{t(e,l,{value:void 0,writable:!1,configurable:!0})}catch{}}typeof e[l]=="function"&&o++}if(o&&We==="framed")try{k.post({__frame_rtc_lockdown_failed:o},"*")}catch{}})();var xt=1e4,pn=35e3,hn=2e3,lt=2e3,ct=Object.freeze([...window.__FRAME_PREAMBLE?.origins??["https://claude.ai","https://preview.claude.ai"]]),mn="https://*.";function Kt(t){for(const e of ct)if(e.endsWith(":*"))try{const r=new URL(t);if(`${r.protocol}//${r.hostname}:*`===e)return!0}catch{}else if(e.startsWith(mn)){if(vn(e.slice(10),t))return!0}else if(t===e)return!0;return!1}function vn(t,e){if(!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(t))return!1;let r;try{r=new URL(e)}catch{return!1}if(r.protocol!=="https:"||r.port!==""||r.origin!==e)return!1;const o=r.hostname;if(!o.endsWith(`.${t}`))return!1;const a=o.slice(0,o.length-t.length-1);return/^[a-z0-9-]+$/.test(a)}var Ne=Object.freeze({...window.__FRAME_PREAMBLE?.capabilities}),Ce=window.__FRAME_PREAMBLE?.transforms,ut=window.__FRAME_PREAMBLE?.comments,ft=window.__FRAME_PREAMBLE?.translate,$e=or(window.__FRAME_PREAMBLE?.cred),zt=(()=>{try{const[t]=performance.getEntriesByType("navigation"),e=t?.serverTiming?.find(r=>r.name==="frame-cred-exp");return e!==void 0&&/^\d{1,15}$/.test(e.description)?ar(Number(e.description)):void 0}catch{return}})();function Wt(t){return fn(()=>import("/_runtime/"+t),void 0)}var Ge=new Set,$t=setTimeout,yn=fetch,_n=AbortController,gn=800+800*Math.random(),wn=3e3,Ve=null,Gt=new Map;function bn(t,e){let r=Gt.get(t);return r||Gt.set(t,r=En(t,e)),r}function En(t,e){if(Ve?.has(t))return Promise.resolve("csp");if(navigator.onLine===!1)return Promise.resolve("offline");const r=new _n;let o=!1;return $t(()=>{o=!0,r.abort()},wn),yn("/_runtime/"+t,{signal:r.signal}).then(a=>(r.abort(),a.ok?/javascript/i.test(a.headers.get("content-type")??"")?e instanceof Error&&/:\d+:\d+\)?$/m.test(e.stack??"")?"eval":"served":"mime":"http"),()=>o?"timeout":Ve?.has(t)?"csp":"net")}function ge(t){if(!Ve){const e=Ve=new Set;try{document.addEventListener("securitypolicyviolation",r=>{const o=/\/_runtime\/([^/?#]+)/.exec(r.blockedURI);o&&r.disposition!=="report"&&e.add(o[1])})}catch{}}return Wt(t).catch(()=>new Promise(e=>$t(e,gn)).then(()=>Wt(t+"?r=1")).then(e=>(e!==void 0&&Ge.add(t),e)))}function Vt(t,e,r){return{contract:t.contract,changes:new Set(t.changes??[]),flags:new Set(t.flags??[]),capabilities:t.capabilities??{},capBudgets:t.capBudgets??{},brokerGen:t.brokerGen,transforms:new Map,shellOrigin:e,shell:r,mount:yt,pipe:()=>({wrap:(o,a)=>(...l)=>{try{return a(...l)}catch(c){return Promise.reject(c)}}})}}var we=null,Q=null;function Yt(t,e,r){try{Object.defineProperty(t,e,{value:r,writable:!1,configurable:!1,enumerable:!0})}catch{try{Object.defineProperty(t,e,{value:r,writable:!1,configurable:!0,enumerable:!0})}catch{}}}var dt=!1;function Jt(t){if(t.hostBackground===!0)return 0;const e=t.hostBackgroundPaceMs;return typeof e=="number"&&e>0&&e<1/0?e:void 0}function Xt(t){const e=document.documentElement;t==="light"||t==="dark"?(e.dataset.theme=t,e.style.colorScheme=t,dt=!0):dt&&(delete e.dataset.theme,e.style.colorScheme="",dt=!1)}var de=new Map,Sn=(t,e)=>Array.isArray(t)&&t.includes(e),pt=null;function ht(){let t;const e={u:new Promise(r=>{t=r}),r:r=>{e.done=!0,t(r)},done:!1,nulled:!1};return e}function Fe(t,e){t.nulled=!0,t.ver=e,t.r(null)}function mt(t,e){for(const[r,o]of de)o.done||(e&&o.asked?e(r,o):Fe(o,t))}function Qt(){for(const t of de.values())if(t.asked&&!t.done)return!0;return!1}var kn=Object.freeze(Object.assign(Object.create(null),{call:Function.prototype.call,apply:Function.prototype.apply,bind:Function.prototype.bind})),vt=!1,yt=(t,e)=>{let r=de.get(t);if(r?.nulled&&vt)r=ht(),de.set(t,r);else if(!r||r.done){r?.nulled&&Q&&k.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:t,phase:"install"}},Q);return}const o=typeof e=="function"?Object.setPrototypeOf(e,kn):Object.assign(Object.create(null),e);typeof o.then=="function"&&delete o.then,r.want=void 0,r.r(Object.freeze(o))};function Zt(){const t=Ut?.value??{};Yt(window,"claude",t);for(const e of Object.keys(Ne)){if(t[e]!==void 0){Yt(t,e,t[e]);continue}de.set(e,ht())}if(t.use===void 0){const e=r=>{if(typeof r!="string"||!Object.hasOwn(Ne,r))return Promise.resolve(null);let o=de.get(r);return o?(pt&&(o.nulled||o.want!==void 0)&&(o=pt(r,o)),o.asked=!0,o.u):Promise.resolve(t[r]??null)};try{Object.defineProperty(t,"use",{value:e,writable:!0,configurable:!0,enumerable:!1})}catch{}}return t}if(We==="framed"){let t;const e=Ce&&_e.test(Ce)?ge(Ce).catch(s=>{t={f:Ce,e:s}}):Promise.resolve(void 0),r=s=>{if(s.type==="auxclick"&&s.button!==1)return;const h=s.target,g=h&&h.closest?h.closest("a[href],area[href]"):null;if(!g)return;const T=g.getAttribute("href");if(!T)return;let U;try{U=new URL(T,document.baseURI)}catch{return}if((U.protocol==="http:"||U.protocol==="https:")&&U.origin!==location.origin){s.preventDefault();const q=(g.getAttribute("target")??"").toLowerCase(),x=s.type==="auxclick"||s.metaKey||s.ctrlKey||s.shiftKey||s.altKey||!["","_self","_top","_parent"].includes(q);k.post({__frame_nav:!0,url:U.href,newTab:x},"*")}};addEventListener("click",r,!0),addEventListener("auxclick",r,!0);const o={},a=s=>{s.isTrusted&&(o.pointer=!0)},l=s=>{s.isTrusted&&(o.click=!0)};addEventListener("pointermove",a,{capture:!0,passive:!0}),addEventListener("click",l,{capture:!0,passive:!0});const c={cb:null};addEventListener("keydown",s=>c.cb?.(s),!0);const d={cb:null};addEventListener("keydown",s=>d.cb?.(s));const N=Kr();e.then(s=>s?.installEscapeForward?.(c,h=>{Q&&k.post(h,Q)})),e.then(s=>{try{s?.installFocusKeep?.()}catch{}}),e.then(s=>{try{s?.installLightDark?.()}catch{}}),e.then(s=>{if(!s?.wireNav)return;const h=k.port("*");s.wireNav(h,()=>m&&Object.hasOwn(m,"nativeNewTab")?m.nativeNewTab:void 0),removeEventListener("click",r,!0),removeEventListener("auxclick",r,!0),removeEventListener("pointermove",a,!0),removeEventListener("click",l,!0),s.wireEngagement?.(o,h,N)});let C=null;try{C=cn(wr(window.name))}catch{}const R=document.readyState==="loading"?new Promise(s=>document.addEventListener("DOMContentLoaded",()=>s(),{once:!0})):Promise.resolve();let _="dcl",M=!1;R.then(()=>{M=!0});let A=null,w=null;try{w=br(window.name),A=Mt(null,w)}catch{}const I=Zt();let H=null;try{H=Dr(I,A,{post:(s,h)=>k.post(s,h),dcl:R},w)}catch{}e.then(s=>{try{H&&s?.installHotExtras?.(H)}catch{}});let m=null,Z=null,K=0;const J=k.on((s,h,g,T)=>{Kt(h)&&lr(s)&&(T(),m=s.__frame_init,Q=h,J(),clearTimeout(K),Z?.())});if($e){const s=zt===void 0?{__frame_cred:$e}:{__frame_cred:$e,exp:zt};for(const h of ct)try{h.includes("*")||k.post(s,h)}catch{}}k.post({__frame_connect:!0},"*");try{H?.afterConnect()}catch{}const B=setTimeout,D=clearTimeout,W=()=>new Promise(s=>B(s,0));let ae=()=>NaN,pe=()=>[];try{ae=performance.now.bind(performance),pe=performance.getEntriesByType.bind(performance)}catch{}let he=0,F=null;const b=()=>{try{k.post({__frame_alive:!0},"*"),F&&!m&&!M&&!Qt()&&ae()<pn&&(F(),k.post({__frame_init_wait:!0},"*"))}catch{}he=B(b,hn)},j=()=>D(he);addEventListener("load",j,{once:!0});const z=new Promise(s=>{Z=s,F=()=>{D(K),K=B(()=>{F=null,J(),s()},xt)},F()});b();const $=new WeakSet;addEventListener("error",s=>{s.target&&$.add(s.target)},!0);try{en(Pt(),$e,()=>{e.then(s=>{try{s?.drawRefusedNotice?.()}catch{}})})}catch{}const ee=()=>{let s=[];try{s=[...document.querySelectorAll("link[rel~=stylesheet]:not([rel~=alternate])")].filter(g=>!g.sheet&&!g.disabled&&!$.has(g)&&g.getAttribute("href")&&URL.canParse(g.href)&&(!g.media||matchMedia(g.media).matches))}catch{}let h=s.length;return h===0?Promise.resolve():new Promise(g=>{try{const T=lt-ae();T>0&&(_="sheets");const U=B(g,T>0?T<lt?T:lt:0),q=()=>{--h===0&&(D(U),g())};for(const x of s)x.addEventListener("load",q,{once:!0}),x.addEventListener("error",q,{once:!0})}catch{g()}})};R.then(()=>{try{C?.restore()}catch{}});const be=Promise.all([z,R,e]).then(s=>{if(!m||!Q)return;const h=Jt(m),g=m.hostOverlays===!0;if(!g&&!h)return;const T=s[2],U=ie=>{try{return ie?.()===!0}catch{return!1}},q={cover:U(T?.declaresCover),...m.hostSides===!0&&{sides:U(T?.declaresSides)},...T?.answerLayoutCheck&&{checks:!0},...U(T?.declaresNoJump)&&{noJump:!0}};if(g&&k.post({__frame_layout:q},Q),h===void 0)return;const x=Q;return W().then(ee).then(()=>{try{T?.watchBackground?.(ie=>k.post({__frame_layout:{...q,background:ie}},x),h)}catch{}})}),me={cb:null};k.on((s,h)=>{if(Kt(h)&&cr(s)){try{C?.promoted()}catch{}me.cb?.()}}),z.then(async()=>{if(!m||!Q){mt();try{H?.onNoInit()}catch{}return}if(Xt(m.theme),m.hostVisible===!1&&e.then(i=>i?.applyHostVisible?.(!1,N)),m.hostKeys!==void 0){const i=Q,v=m.hostKeys;e.then(p=>p?.installHostKeyForward?.(d,v,E=>k.post(E,i),k.port(i)))}try{H?.onInit(m.hot,Q)}catch{}const s=Q,h=k.port(s),g=(i,v)=>k.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:i,phase:v}},s),T=(i,v,p)=>{new Promise(E=>E(bn(v,p))).then(E=>g(i,E),()=>g(i))},U=i=>k.post({__frame_cap_recovered:{cap:i}},s);let q=m.brokerGen;const x=()=>H?.boot.ver??"",ie=x(),G=(i,v)=>{const p=x();D(v.t),v.sent=!0,v.want=p,v.t=B(()=>{v.done||(v.sent=!1,Fe(v,p))},xt),k.post({__frame_cap_want:!0,cap:i,ver:p},s)},Ye=(i,v)=>{const p=de.get(i.cap),E=Ne[i.cap];if(!v||!p||p.done||p.want!==i.ver||!_e.test(E))return;if(D(p.t),p.want=void 0,q=i.brokerGen??q,i.ver!==x()){G(i.cap,p);return}if(!i.grant||i.cap==="network"){Fe(p,i.ver);return}const te=we,V=we={...te,capabilities:{...te.capabilities,[i.cap]:i.grant},capBudgets:{...te.capBudgets,[i.cap]:{...te.capBudgets[i.cap],...i.budgets}}};ge(E).then(re=>{Ge.has(E)&&U(i.cap),V.brokerGen=q,vt=!0;try{re?.install?.(V)}catch{g(i.cap,"install")}finally{vt=!1}},re=>T(i.cap,E,re)).then(()=>{p.done||Fe(p,i.ver)})};let oe=!1,Ie=!1;k.on((i,v,p)=>{if(v!==s)return;try{if(H?.onShell(i))return}catch{}if(fr(i)&&Xt(i.__frame_theme.theme),Nr(i)&&Ye(i,p),p&&Cr(i)&&(q=i.brokerGen??q),ur(i)){const V=i.__frame_host_visible.visible;e.then(re=>re?.applyHostVisible?.(V,N))}i?.__frame_native_new_tab_off&&delete m?.nativeNewTab,i?.__frame_layout_check&&e.then(V=>V?.answerLayoutCheck?.(i,re=>k.post({__frame_layout_verdict:re},s)));const E=i?.__fc_mode;E&&typeof E=="object"&&!oe&&ut&&_e.test(ut)&&(oe=!0,ge(ut).then(V=>V.install?.(s,E.on===!0,h)).catch(()=>{}));const te=i?.__ft_cmd;te&&typeof te=="object"&&!Ie&&ft&&_e.test(ft)&&(Ie=!0,ge(ft).then(V=>V.install?.(s,te,h)).catch(()=>{}))});const He=Object.keys(m.capabilities??{}),ve=He.filter(i=>Object.hasOwn(Ne,i)).map(i=>[i,Ne[i]]).filter(i=>typeof i[1]=="string"&&_e.test(i[1])),se=s;let je=!1,qe=()=>{};const Be=new Promise(i=>{qe=()=>{je=!0,i()}}),Ee=()=>(je||(_="caps"),Be),Se=A!==null||Tt(m.hot)||m.hostVisible===!1||m.hostOverlays===!0;M&&(_="init");const Je=Jt(m)!==void 0,ke=R.then(()=>(Je&&Ee(),Je?be:void 0)).then(()=>Se?Ee():W()).then(ee).then(()=>{let i=!0;try{i=Se||Qt()}catch{}return i?Ee():void 0}).then(()=>{j();const i=ir(pe,ae);let v=!1;try{v=!C?.short()&&!location.hash&&!document.querySelector("iframe,video,object,embed")&&![...document.querySelectorAll("script")].some(p=>p.src&&p.async)&&[...document.querySelectorAll("img")].every(p=>p.complete)}catch{}k.post(i?{__frame_ready:!0,nav:i,gate:_,steady:v}:{__frame_ready:!0,gate:_,steady:v},se),e.then(p=>{p?.installSizeReporter?.(se,me,h),p?.installPaintReporter?.(h),p?.installDrawnReporter?.(h,m?.drawnAtRest===!0)}),e.then(p=>{try{p?.installTabStop?.(E=>k.post(E,se))}catch{}})}),Re=await Promise.allSettled(ve.map(([,i])=>ge(i))),le=await e;if(le?.buildBoot||(t?T("_transforms",t.f,t.e):g("_transforms")),le?.buildBoot)try{we=le.buildBoot(m,le.TRANSFORMS??{},{shellOrigin:se,mount:yt,shell:h},i=>k.post({__frame_cap_telemetry:i},se))}catch{g("_transforms","install"),we=Vt(m,se,h)}else we=Vt(m,se,h);le?.buildBoot&&Ge.has(Ce??"")&&U("_transforms");const De=we;De.brokerGen=q;try{le?.installAnchorMirror?.(h)}catch{}Re.forEach((i,v)=>{const[p,E]=ve[v];if(i.status!=="fulfilled"){T(p,E,i.reason);return}Ge.has(E)&&U(p);try{i.value?.install?.(De)}catch{g(p,"install")}});const Ue=m.capWants===!0,Xe=m.usable,xe=i=>!!x()&&Sn(Xe,i)&&!He.includes(i);Ue&&(pt=(i,v)=>{const p=x();if(!p)return v;if(!v.nulled)return v.want!==p&&G(i,v),v;if(p===v.ver&&(v.sent||!xe(i)))return v;const E=ht();return de.set(i,E),G(i,E),E}),mt(ie,Ue?(i,v)=>x()!==ie||xe(i)?G(i,v):Fe(v,ie):void 0),qe(),await ke})}else st&&(Zt(),un(st,ct,ge,{settle:mt,mount:yt}))})();</script><!-- /frame-runtime --><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Pitch Warta Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link rel="stylesheet" href="./css2">
+<style>
+/* Layout: one reading column of a stage script; timeline bar on top, then cue cards per speaker. Warta navy + lime. */
+:root {
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --ink: #0b2340;
+  --muted: #56657a;
+  --line: #dde2e9;
+  --navy: #0f3f76;
+  --lime: #8dc63f;
+  --lime-ink: #1f3a06;
+  --lime-soft: #eaf5da;
+  --red: #c62a1f;
+  --amber: #b86e00;
+  --font-body: "Open Sans", "Segoe UI", system-ui, sans-serif;
+  --font-head: "Open Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #07182b; --surface: #0d2339; --ink: #e9f0f8; --muted: #9db0c6; --line: #1f3a56;
+    --navy: #7fb2ec; --lime: #9fd451; --lime-ink: #0b1d02; --lime-soft: #17311b; --red: #ff7a6e; --amber: #f0b44a;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #07182b; --surface: #0d2339; --ink: #e9f0f8; --muted: #9db0c6; --line: #1f3a56;
+  --navy: #7fb2ec; --lime: #9fd451; --lime-ink: #0b1d02; --lime-soft: #17311b; --red: #ff7a6e; --amber: #f0b44a;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font: 16px/1.6 var(--font-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 32px 64px;
+}
+main { max-width: 860px; margin: 0 auto; display: grid; gap: 48px; }
+h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; margin: 0; line-height: 1.2; }
+h1 { font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 800; }
+h2 { font-size: 1.55rem; font-weight: 800; }
+h3 { font-size: 1.1rem; font-weight: 700; }
+p { margin: 0; max-width: 68ch; }
+.eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--navy); }
+section { display: grid; gap: 18px; }
+.lede { color: var(--muted); font-size: 1.05rem; }
+.facts { display: flex; flex-wrap: wrap; gap: 10px; }
+.fact { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; font-size: .9rem; }
+.fact b { font-variant-numeric: tabular-nums; }
+mark { background: var(--lime-soft); color: inherit; padding: 0 .2em; border-radius: 3px; }
+code, .mono { font-family: var(--font-mono); font-size: .86em; }
+code { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; word-break: break-word; }
+
+/* timeline */
+.timeline { display: flex; height: 64px; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
+.seg { display: grid; align-content: center; padding: 0 8px; font-size: .78rem; line-height: 1.25; min-width: 0; color: #fff; }
+.seg b { display: block; font-size: .85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.seg span { font-family: var(--font-mono); font-size: .72rem; opacity: .85; }
+.seg.slide { background: #0f3f76; }
+.seg.demo { background: #8dc63f; color: #12290a; }
+.seg.buf { background: var(--line); color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .88rem; color: var(--muted); }
+
+/* opinion */
+.opinion { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; display: grid; gap: 12px; }
+.opinion ol { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+
+/* cue cards */
+.cue { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: grid; gap: 12px; }
+.cue-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; }
+.who { background: var(--navy); color: var(--surface); font-weight: 700; font-size: .8rem; border-radius: 999px; padding: 2px 12px; }
+.time { font-family: var(--font-mono); font-size: .82rem; color: var(--muted); }
+.crit { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-size: .74rem; font-weight: 700; border-radius: 6px; padding: 1px 8px; background: var(--lime-soft); color: var(--ink); border: 1px solid var(--line); }
+.say { font-size: 1.08rem; line-height: 1.65; border-left: 3px solid var(--lime); padding-left: 14px; }
+.note { font-size: .9rem; color: var(--muted); }
+
+/* demo steps */
+.steps { display: grid; gap: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); }
+.step { display: grid; grid-template-columns: 74px 1fr; gap: 14px; padding: 14px 16px; border-top: 1px solid var(--line); }
+.step:first-child { border-top: 0; }
+.step .t { font-family: var(--font-mono); font-size: .85rem; color: var(--navy); font-weight: 500; padding-top: 2px; }
+.step .do { font-size: .88rem; color: var(--muted); }
+.step .do b { color: var(--ink); }
+.step .line { margin-top: 4px; }
+.optional { color: var(--amber); font-weight: 700; font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; }
+
+.options { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.opt { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; display: grid; gap: 8px; align-content: start; }
+.opt.pick { border: 2px solid var(--lime); }
+.opt .tag { justify-self: start; font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; border-radius: 6px; padding: 1px 8px; background: var(--lime); color: var(--lime-ink); }
+.opt .tag.alt { background: var(--line); color: var(--ink); }
+.opt ul { margin: 0; padding-left: 1.1em; font-size: .92rem; }
+.pc { font-size: .9rem; }
+.pc .plus { color: var(--navy); font-weight: 700; }
+.pc .minus { color: var(--red); font-weight: 700; }
+
+/* tables */
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: .92rem; }
+th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-top: 1px solid var(--line); }
+thead th { border-top: 0; font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+td.num { font-family: var(--font-mono); white-space: nowrap; color: var(--navy); }
+td.rank { font-family: var(--font-mono); color: var(--muted); width: 36px; }
+
+.checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.checklist li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; }
+.box { width: 18px; height: 18px; border: 2px solid var(--navy); border-radius: 4px; margin-top: 4px; }
+
+.qa { display: grid; gap: 10px; }
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
+summary { cursor: pointer; font-weight: 700; }
+summary:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; border-radius: 4px; }
+details p { margin-top: 8px; }
+footer { color: var(--muted); font-size: .85rem; }
+@media (max-width: 520px) {
+  .step { grid-template-columns: 1fr; gap: 4px; }
+  .seg b { font-size: .72rem; }
+  .seg span { display: none; }
+}
+</style>
+
+<main>
+  <header style="display:grid;gap:14px">
+    <div class="eyebrow">Innovation Hack · Wyzwanie 3 · Cementownia Warta</div>
+    <h1>Pitch Warta Lab: kto mówi, co mówi i jak pokazać demo</h1>
+    <p class="lede">Scenariusz na 4 minuty prezentacji. Każdy fragment ma przypisaną osobę, czas i kryterium jury, za które zbiera punkty. Teksty są do mówienia na głos, nie do czytania ze slajdu.</p>
+    <div class="facts">
+      <span class="fact"><b>4:00</b> limit</span>
+      <span class="fact"><b>2:00</b> demo na żywo</span>
+      <span class="fact"><b>5</b> slajdów, slajd 3 = demo</span>
+      <span class="fact"><b>5</b> osób, każda mówi</span>
+      <span class="fact">Plik: <code>Warta-Lab-AppStore-v3.pptx</code></span>
+    </div>
+  </header>
+
+  <section aria-labelledby="split">
+    <div class="eyebrow">Podział czasu</div>
+    <h2 id="split">Połowa slajdy, połowa demo</h2>
+    <div class="timeline" role="img" aria-label="Oś czasu: slajd 1 od 0:00 do 0:30, slajd 2 do 0:55, demo do 2:55, slajd 4 do 3:25, slajd 5 do 3:55, 5 sekund zapasu">
+      <div class="seg slide" style="flex:30"><b>S1 Problem</b><span>0:00</span></div>
+      <div class="seg slide" style="flex:25;background:#164c8a"><b>S2 Kto</b><span>0:30</span></div>
+      <div class="seg demo" style="flex:120"><b>DEMO na żywo</b><span>0:55 – 2:55</span></div>
+      <div class="seg slide" style="flex:30"><b>S4 AI + API</b><span>2:55</span></div>
+      <div class="seg slide" style="flex:30;background:#164c8a"><b>S5 Wartość</b><span>3:25</span></div>
+      <div class="seg buf" style="flex:5" title="zapas"></div>
+    </div>
+    <div class="legend"><span>Granat: slajdy (2 min)</span><span>Zielony: telefon na projektorze (2 min)</span><span>Szary: 5 s zapasu</span></div>
+
+    <div class="opinion">
+      <h3>Moje zdanie: jak to podzielić</h3>
+      <ol>
+        <li><b>Demo zastępuje slajd 3.</b> Slajd 3 („Zbliż telefon…”) jest na ekranie tylko przez sekundę przejścia. Za prototyp (kryterium b) jest 25 pkt, a za „działa naprawdę” 10 z nich. Działający telefon przekonuje lepiej niż zrzut ekranu.</li>
+        <li><b>Demo to jedna historia, a nie przegląd funkcji.</b> Jedno urządzenie (waga <span class="mono">121/A</span>), jeden dzień: alarm → NFC → AI → zrobione. Jury bez wiedzy technicznej zapamięta historię, a nie listę 11 funkcji.</li>
+        <li><b>Mówią wszyscy.</b> „Zaangażowanie całego zespołu” to osobne 5 pkt. Każda osoba ma swój fragment, a na końcu cały zespół stoi z przodu.</li>
+        <li><b>Koszty, integracja i 17025 idą do pytań.</b> W 4 minutach się nie zmieszczą. Mówimy jedno zdanie, a szczegóły mamy gotowe na Q&amp;A (sekcja na dole).</li>
+        <li><b>Plan B jest nagrany.</b> Dwuminutowe nagranie ekranu tego samego scenariusza czeka na laptopie. Jeśli Wi-Fi albo AI zawiedzie, puszczamy nagranie i mówimy ten sam tekst.</li>
+      </ol>
+      <p class="note">Przydział osób to propozycja według ról z <code>docs/05-kryteria.md</code>. Zamieńcie, jeśli ktoś mówi lepiej.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="crit">
+    <div class="eyebrow">Mapa punktów</div>
+    <h2 id="crit">Gdzie zbieramy punkty jury</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Kryterium</th><th>Pkt</th><th>Gdzie</th><th>Zdanie, które musi paść</th></tr></thead>
+        <tbody>
+          <tr><td>a1 Zrozumienie problemu</td><td class="num">5</td><td>S1</td><td>„Kilkaset urządzeń, naklejki i segregatory, pilnuje jedna osoba.”</td></tr>
+          <tr><td>a2 Dopasowanie do Warty</td><td class="num">5</td><td>S1, demo</td><td>Kody <span class="mono">121/A</span>, termin jako miesiąc i rok jak na naklejce, trzy pracownie.</td></tr>
+          <tr><td>a3 Integracja z procesami</td><td class="num">5</td><td>demo, S4</td><td>„Proces się nie zmienia: ta sama naklejka, tylko z tagiem NFC.” + otwarte API.</td></tr>
+          <tr><td>a4 Koszty wdrożenia</td><td class="num">5</td><td>S5, Q&amp;A</td><td>„Licencje 0 zł, serwer w zakładzie, telefony już są.”</td></tr>
+          <tr><td>a5 KPI</td><td class="num">5</td><td>S5</td><td>„90% szybciej to, co automatyzujemy, czyli ok. 7% roku pracy specjalisty.”</td></tr>
+          <tr><td>b Prototyp (MVP)</td><td class="num">25</td><td>demo</td><td>Telefon na projektorze, prawdziwe dane, nic nie jest makietą.</td></tr>
+          <tr><td>c Innowacja</td><td class="num">25</td><td>S4, demo</td><td>AI czyta świadectwo, NFC zapis i odczyt, terminy liczone same.</td></tr>
+          <tr><td>e Prezentacja i Q&amp;A</td><td class="num">25</td><td>całość</td><td>Mieścimy się w 4:00, mówi 5 osób, odpowiedzi z sekcji Q&amp;A.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="script">
+    <div class="eyebrow">Tekst do slajdów</div>
+    <h2 id="script">Co mówić przy każdym slajdzie</h2>
+
+    <article class="cue">
+      <div class="cue-head"><span class="who">Misza</span><h3>Slajd 1 · Problem</h3><span class="time">0:00 – 0:30</span></div>
+      <div class="crit"><span class="chip">a1 problem</span><span class="chip">a2 Warta</span></div>
+      <p class="say">Laboratorium Cementowni Warta ma kilkaset urządzeń pomiarowych. Każde ma papierową naklejkę z datą wzorcowania, a karty sprawdzeń leżą w segregatorach na trzech pracowniach. Terminów pilnuje jedna osoba w biurze, ręcznie, raz w miesiącu. Przeoczony termin to sprzęt, którego nie wolno używać, i problem przy akredytacji. Jak powiedziała nam specjalistka: <mark>„jak coś jest niedopilnowane, to potem to spada na mnie”</mark>.</p>
+    </article>
+
+    <article class="cue">
+      <div class="cue-head"><span class="who">Misza</span><h3>Slajd 2 · Kto, kiedy, czego potrzebuje</h3><span class="time">0:30 – 0:55</span></div>
+      <div class="crit"><span class="chip">a1 problem</span><span class="chip">e logika</span></div>
+      <p class="say">Nasza użytkowniczka to właśnie ona, specjalistka w biurze. Wzorcowanie w zewnętrznej firmie trwa do dwóch miesięcy, a zakup wzorca z zagranicy nawet pół roku. Musi więc wiedzieć z wyprzedzeniem. Potrzebuje jednego: żeby system sam jej powiedział, co i kiedy. <mark>Pokażemy to na żywo.</mark></p>
+      <p class="note">Na „pokażemy to na żywo” ktoś przełącza projektor na telefon (albo klika slajd 3 i od razu przełącza).</p>
+    </article>
+
+    <article class="cue">
+      <div class="cue-head"><span class="who">Jakub + Ivan</span><h3>Slajd 3 · Demo na żywo</h3><span class="time">0:55 – 2:55</span></div>
+      <div class="crit"><span class="chip">b prototyp</span><span class="chip">a3 integracja</span><span class="chip">c innowacja</span></div>
+      <p class="note">Pełny tekst demo jest niżej, w sekcji „Demo w 2 minuty”. Jakub mówi, Ivan trzyma telefon i klika.</p>
+    </article>
+
+    <article class="cue">
+      <div class="cue-head"><span class="who">Andrii</span><h3>Slajd 4 · AI przepisuje świadectwo</h3><span class="time">2:55 – 3:25</span></div>
+      <div class="crit"><span class="chip">c innowacja</span><span class="chip">a3 integracja</span></div>
+      <p class="say">Co zrobiliśmy inaczej? Po wzorcowaniu firma odsyła papierowe świadectwo. U nas specjalista robi mu zdjęcie, a <mark>model AI sam wypełnia formularz</mark>: firmę, numer, datę, błędy i niepewności. Decyzję OK albo NIE OK zawsze podejmuje człowiek. Terminy nie są wpisywane, tylko liczone z danych, więc nie zestarzeją się jak naklejka. A cały system ma <mark>otwarte API</mark>, więc jest gotowy do integracji z urządzeniami pomiarowymi i systemami zakładu.</p>
+    </article>
+
+    <article class="cue">
+      <div class="cue-head"><span class="who">Timur</span><h3>Slajd 5 · Dlaczego warto i dlaczego my</h3><span class="time">3:25 – 3:55</span></div>
+      <div class="crit"><span class="chip">a5 KPI</span><span class="chip">a4 koszty</span><span class="chip">e zespół</span></div>
+      <p class="say">Dlaczego warto? Aplikacja sama przypomina o terminach, jak na tym ekranie. Pracę, którą automatyzujemy, robi się <mark>o około 90 procent szybciej</mark>. To około <mark>7 procent całego roku pracy specjalisty</mark>, czyli mniej więcej trzy tygodnie. Licencje: zero złotych, a serwer może stać w zakładzie. Jesteśmy zespołem pięciu osób i w czasie hackathonu zbudowaliśmy działającą aplikację na Androida, iOS i przeglądarkę. Dziękujemy.</p>
+      <p class="note">Na „Dziękujemy” cały zespół stoi z przodu. Przy liczbach można dodać „szacunek, chętnie policzymy na Waszych danych”.</p>
+    </article>
+  </section>
+
+  <section aria-labelledby="demo">
+    <div class="eyebrow">Demo</div>
+    <h2 id="demo">Demo w 2 minuty: trzy opcje</h2>
+    <div class="options">
+      <div class="opt pick">
+        <span class="tag">Polecam</span>
+        <h3>A. Jeden dzień wagi 121/A</h3>
+        <p class="pc">Jeden telefon na projektorze, jedna historia: alarm → NFC → AI → wynik.</p>
+        <p class="pc"><span class="plus">+</span> najwięcej „wow”, pokrywa b i c<br><span class="minus">−</span> zależy od Wi-Fi i od działającego klucza AI</p>
+      </div>
+      <div class="opt">
+        <span class="tag alt">Alternatywa</span>
+        <h3>B. Biuro i pracownia naraz</h3>
+        <p class="pc">Laptop (biuro) i telefon (laborant) obok siebie. Laborant wpisuje sprawdzenie poza normą, a laptop po kilku sekundach pokazuje czerwony alert.</p>
+        <p class="pc"><span class="plus">+</span> widać synchronizację na żywo<br><span class="minus">−</span> dwa ekrany na jednym projektorze, trudniej śledzić</p>
+      </div>
+      <div class="opt">
+        <span class="tag alt">Plan B</span>
+        <h3>C. Nagranie + narracja na żywo</h3>
+        <p class="pc">Nagranie ekranu telefonu z opcji A, a Jakub mówi ten sam tekst.</p>
+        <p class="pc"><span class="plus">+</span> zero ryzyka<br><span class="minus">−</span> jury może pytać, czy to naprawdę działa</p>
+      </div>
+    </div>
+
+    <h3>Scenariusz A, sekunda po sekundzie</h3>
+    <div class="steps">
+      <div class="step"><div class="t">0:00</div><div>
+        <div class="do"><b>Timur</b> (z laptopa): <code>uv run python -m app.demo_director --action jump --date 2026-12-01</code> albo przycisk push w konsoli <code>/demo.html</code>. Na telefonie wyskakuje baner.</div>
+        <p class="say line">Jest pierwszy grudnia. Specjalistka nic nie otwiera. Telefon sam jej mówi: zbliża się termin wzorcowania.</p>
+      </div></div>
+      <div class="step"><div class="t">0:15</div><div>
+        <div class="do"><b>Ivan</b>: klika baner albo dzwonek → lista powiadomień → Przegląd „Wymaga uwagi”.</div>
+        <p class="say line">Jedno kliknięcie i ma całą listę: czerwone są po terminie, pomarańczowe się zbliżają. Nie trzeba niczego czytać.</p>
+      </div></div>
+      <div class="step"><div class="t">0:30</div><div>
+        <div class="do"><b>Ivan</b>: podchodzi do rekwizytu z naklejką <span class="mono">121/A</span> i tagiem NFC, przykłada telefon → otwiera się karta wagi.</div>
+        <p class="say line">Laborant idzie do urządzenia. Zamiast segregatora przykłada telefon do naklejki. Trzy sekundy i ma terminy, historię i listę osób upoważnionych. Naklejka zostaje ta sama, dochodzi tylko tag NFC albo kod QR. <mark>Proces się nie zmienia.</mark></p>
+      </div></div>
+      <div class="step"><div class="t">0:55</div><div>
+        <div class="do"><b>Ivan</b>: Zarejestruj świadectwo → Zrób zdjęcie wydrukowanego świadectwa <span class="mono">waga-121-A</span> → AI wypełnia pola → Decyzja: OK → Zapisz.</div>
+        <p class="say line">Wzorcowanie wróciło z firmy z papierowym świadectwem. Robimy zdjęcie i model AI sam przepisuje firmę, numer świadectwa i wyniki. Specjalista tylko sprawdza i klika OK. Następny termin policzył się sam.</p>
+        <p class="note">Jeśli AI myśli dłużej niż 10 s, mówimy „model czyta dokument, wynik pokażemy na slajdzie” i idziemy dalej. Slajd 4 ma zrzut gotowego wyniku.</p>
+      </div></div>
+      <div class="step"><div class="t">1:35</div><div>
+        <div class="do"><span class="optional">Jeśli jest czas</span> · <b>Timur</b>: <code>--action result</code> (wynik SO₃ 3,35%) albo Ivan wpisuje wynik ręcznie → czerwone „poza zakresem”.</div>
+        <p class="say line">A tu laborant wpisuje wynik badania cementu. Poza normą: widać od razu, a nie przy wyrywkowej kontroli tydzień później.</p>
+      </div></div>
+      <div class="step"><div class="t">1:55</div><div>
+        <div class="do"><b>Jakub</b>: przełącza projektor z powrotem na slajdy.</div>
+        <p class="say line">Wszystko, co zrobiła pracownia, biuro widzi w tej samej chwili. Wracamy do slajdów.</p>
+      </div></div>
+    </div>
+
+    <h3>Przygotowanie przed wyjściem na scenę</h3>
+    <ul class="checklist">
+      <li><span class="box" aria-hidden="true"></span><span>Reset danych: <code>uv run python -m app.demo_director --action reset</code>, potem <code>--action status</code>, żeby sprawdzić liczniki.</span></li>
+      <li><span class="box" aria-hidden="true"></span><span>Tag NFC zapisany wcześniej przyciskiem „Zapisz tag NFC” na karcie <span class="mono">121/A</span> i przyklejony do rekwizytu. Obok wydrukowany kod QR jako zapas.</span></li>
+      <li><span class="box" aria-hidden="true"></span><span>Świadectwo wydrukowane z <code>docs/demo-documents/degraded/pdf/waga-121-A.pdf</code>. AI przetestowane dzisiaj na tym wydruku: <code>OCR_API_URL</code>, <code>OCR_API_KEY</code> i włączone „ocr_enabled”.</span></li>
+      <li><span class="box" aria-hidden="true"></span><span>Telefon na projektorze: Android przez <code>scrcpy</code> po kablu, iPhone przez AirPlay. Jasność na maksimum, większa czcionka, tryb „nie przeszkadzać” bez blokowania naszej aplikacji.</span></li>
+      <li><span class="box" aria-hidden="true"></span><span>Sieć: własny hotspot zamiast Wi-Fi sali. Laptop z backendem i telefon w tej samej sieci.</span></li>
+      <li><span class="box" aria-hidden="true"></span><span>Nagranie opcji A otwarte na laptopie w drugim oknie. Decyzja na żywo albo z nagrania zapada 10 minut przed wejściem.</span></li>
+      <li><span class="box" aria-hidden="true"></span><span>Dwie pełne próby ze stoperem. Cel: 3:50, żeby zostało 10 s zapasu.</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="features">
+    <div class="eyebrow">Ranking funkcji</div>
+    <h2 id="features">Najlepsze funkcje i jak je pokazać</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Funkcja</th><th>Jak pokazać</th><th>Jedno zdanie</th></tr></thead>
+        <tbody>
+          <tr><td class="rank">1</td><td><b>Alarm o terminie</b> (baner + licznik przy dzwonku)</td><td>Na żywo: <code>jump</code> z laptopa, a baner wyskakuje na projektorze</td><td>„System sam mówi, co i kiedy.”</td></tr>
+          <tr><td class="rank">2</td><td><b>NFC: odczyt i zapis taga</b></td><td>Fizyczny gest: przyłożenie telefonu do rekwizytu</td><td>„Trzy sekundy zamiast segregatora.”</td></tr>
+          <tr><td class="rank">3</td><td><b>AI czyta świadectwo wzorcowania</b></td><td>Zdjęcie wydruku, a pola wypełniają się same</td><td>„Specjalista tylko sprawdza i zatwierdza.”</td></tr>
+          <tr><td class="rank">4</td><td><b>Przegląd „Wymaga uwagi”</b></td><td>Pierwszy ekran po zalogowaniu (slajd 1)</td><td>„Jeden widok, wszystko co pilne.”</td></tr>
+          <tr><td class="rank">5</td><td><b>Wynik poza zakresem na czerwono</b></td><td><code>--action result</code> albo ręczny wpis 3,35% SO₃</td><td>„Błąd widać od razu, nie po tygodniu.”</td></tr>
+          <tr><td class="rank">6</td><td><b>Raport PDF dla kierownika</b></td><td><code>--action report</code>, tylko na pytania. Kierowniczka laboratorium może być w jury</td><td>„Kierownik dostaje gotowy dokument.”</td></tr>
+          <tr><td class="rank">7</td><td><b>Uprawnienia do urządzeń</b></td><td>Na pytania: laborant innej pracowni widzi „brak uprawnień”</td><td>„Jak w karcie ewidencji, tylko pilnuje system.”</td></tr>
+          <tr><td class="rank">8</td><td><b>Otwarte API + historia zmian</b></td><td>Na pytania: <code>/api/docs</code> i historia „kto, kiedy, co”</td><td>„Gotowe do integracji i do audytu.”</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Zasada: w demo pokazujemy 1–3 (plus 5, jeśli jest czas). 4 jest na slajdach, a 6–8 trzymamy na pytania.</p>
+  </section>
+
+  <section aria-labelledby="qa">
+    <div class="eyebrow">Pytania jury</div>
+    <h2 id="qa">Gotowe odpowiedzi na Q&amp;A</h2>
+    <div class="qa">
+      <details><summary>Skąd 90% i 7%?</summary><p>To szacunek na poziomie czynności: przegląd terminów z ok. 60 do 10 minut, znalezienie karty urządzenia z ok. 10 minut do kilku sekund, przepisywanie świadectwa robi AI. Razem ok. 120 h z ok. 1700 h rocznie na jednego specjalistę. Chętnie policzymy to na Waszych prawdziwych czasach.</p></details>
+      <details><summary>Dlaczego nie kupić gotowego LIMS?</summary><p>LIMS to duży system do próbek, zleceń i sprawozdań, z ceną na zapytanie i wielomiesięcznym wdrożeniem. My robimy dokładnie nadzór nad sprzętem, odczynnikami i zakresami, z licencją 0 zł, a start to przepisanie danych z naklejek.</p></details>
+      <details><summary>Ile to kosztuje i kto to utrzyma?</summary><p>Licencje 0 zł, bo wszystko jest open source. Serwer to istniejąca infrastruktura IT. Konto Apple to 99 USD rocznie, Google 25 USD jednorazowo albo instalacja przez dział IT. Utrzymanie szacujemy na 1–2 dni w miesiącu. Pilotaż proponujemy w jednej pracowni.</p></details>
+      <details><summary>Czy to przejdzie audyt PCA (ISO 17025)?</summary><p>Każda zmiana ma historię: kto, kiedy, co i z jakiego powodu. Zapisów technicznych się nie kasuje, poprawka to edycja z uzasadnieniem. Decyzja „NIE OK” po wzorcowaniu wycofuje sprzęt. Kartę urządzenia z historią drukujemy do PDF, a system ma raport walidacji.</p></details>
+      <details><summary>Czy dane są bezpieczne? Czy skan świadectwa idzie do chmury?</summary><p>Serwer może stać w zakładzie, z HTTPS i tokenami, które można odwołać. Wysyłka skanu do modelu AI jest domyślnie wyłączona i włącza ją administrator. Model jest wymienny: można wskazać dostawcę zatwierdzonego przez firmę albo własny serwer.</p></details>
+      <details><summary>Czy pracownicy będą tego używać?</summary><p>Wpis z telefonu jest szybszy niż długopis i segregator. Nie każemy codziennie liczyć zużycia odczynników: spis raz w tygodniu albo w miesiącu, tak jak chciała mentorka.</p></details>
+      <details><summary>A jak na pracowni nie ma zasięgu?</summary><p>Dziś aplikacja potrzebuje sieci zakładowej. Tryb offline jest zaplanowany na następny etap.</p></details>
+      <details><summary>Czy zadziała w innym laboratorium?</summary><p>Tak. Pracownie, zakresy, progi, formularze i reguły powiadomień ustawia się w aplikacji, bez programisty. Każde laboratorium akredytowane ma te same wymagania normy.</p></details>
+      <details><summary>Jak to połączyć z urządzeniami pomiarowymi?</summary><p>System ma otwarte API REST z dokumentacją OpenAPI, więc urządzenie albo inny system może wysyłać wyniki. Konektor do konkretnego modelu urządzenia robimy na etapie wdrożenia.</p></details>
+    </div>
+  </section>
+
+  <footer>Na podstawie <code>docs/05-kryteria.md</code>, prezentacji <code>Warta-Lab-AppStore-v3.pptx</code> i gałęzi <code>feat/backend-demo-director</code>. Liczby 90% i 7% to szacunek zespołu, nie pomiar.</footer>
+</main>
+
+</body></html>

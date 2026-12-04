@@ -1,0 +1,29 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+title Trwałe dostarczenie zdarzenia przez REST
+participant "Worker modułu 4" as W
+database "PostgreSQL M4" as DB
+participant "REST modułu 7" as M7
+database "Inbox i zadania M7" as IN
+W -> DB : odczyt najstarszego gotowego\nzdarzenia danego event_id
+DB --> W : message_id + event_sequence + payload
+W -> M7 : POST /internal/v1/enrollment-events\nIdempotency-Key = message_id
+M7 -> IN : inbox UNIQUE(message_id)\n+ zadanie w jednej transakcji
+IN --> M7 : COMMIT
+alt trwały ACK otrzymany
+ M7 --> W : 200/201/204
+ W -> DB : delivered_at w krótkiej transakcji
+else ACK utracony / timeout
+ W -> DB : attempts + next_attempt_at
+ W -> M7 : ponowienie tego samego message_id
+ M7 -> IN : wykrycie identycznego duplikatu
+ M7 --> W : 200/204 bez nowego zadania
+ W -> DB : delivered_at
+end
+note over W,M7
+  Kolejne zdarzenie tego wydarzenia czeka na ACK.
+  Błędy trwałe: BLOCKED i ręczny replay po naprawie.
+  ACK nie potwierdza dostarczenia e-maila.
+end note
+@enduml
